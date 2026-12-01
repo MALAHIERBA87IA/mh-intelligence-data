@@ -1,5 +1,23 @@
 [
   {
+    "titulo": "OpenAI and AWS expand partnership at re:Invent",
+    "link": "https://openai.com/index/openai-aws-reinvent-2026",
+    "fecha": "Tue, 01 Dec 2026 16:30:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "fecha": "Tue, 01 Dec 2026 15:56:55 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "fecha": "Tue, 01 Dec 2026 15:50:26 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
     "titulo": "State of Open Source on Hugging Face: Fall 2026",
     "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
     "fecha": "Mon, 30 Nov 2026 22:15:02 +0000",
@@ -246,14 +264,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Get started with Daybreak Blue",
-    "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "titulo": "Explore the Codex Security Plugin",
+    "link": "https://openai.com/business/learn/codex-security-plugin-demo",
     "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Explore the Codex Security Plugin",
-    "link": "https://openai.com/business/learn/codex-security-plugin-demo",
+    "titulo": "Get started with Daybreak Blue",
+    "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
     "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -288,14 +306,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-    "link": "https://openai.com/business/customer-stories/sumitomo-life",
+    "titulo": "Research acceleration: The jagged frontier",
+    "link": "https://openai.com/index/research-acceleration-jagged-frontier",
     "fecha": "Wed, 18 Nov 2026 08:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Research acceleration: The jagged frontier",
-    "link": "https://openai.com/index/research-acceleration-jagged-frontier",
+    "titulo": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+    "link": "https://openai.com/business/customer-stories/sumitomo-life",
     "fecha": "Wed, 18 Nov 2026 08:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -360,14 +378,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Introducing OpenAI for Chile",
-    "link": "https://openai.com/index/introducing-openai-for-chile",
+    "titulo": "Astra for Law leads in legal intelligence",
+    "link": "https://openai.com/index/astra-law-6-2",
     "fecha": "Tue, 17 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Astra for Law leads in legal intelligence",
-    "link": "https://openai.com/index/astra-law-6-2",
+    "titulo": "Introducing OpenAI for Chile",
+    "link": "https://openai.com/index/introducing-openai-for-chile",
     "fecha": "Tue, 17 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -459,24 +477,6 @@
     "titulo": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
     "link": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
     "fecha": "Fri, 13 Nov 2026 18:00:39 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "XYBench: Helping with the problem behind the question",
-    "link": "https://huggingface.co/blog/allenai/xybench",
-    "fecha": "Fri, 13 Nov 2026 17:02:35 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Introducing ChatGPT Wallet",
-    "link": "https://openai.com/index/introducing-chatgpt-wallet",
-    "fecha": "Fri, 13 Nov 2026 15:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-    "link": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-    "fecha": "Fri, 13 Nov 2026 14:05:22 +0000",
     "fuente": "Hugging Face - Blog"
   }
 ]
