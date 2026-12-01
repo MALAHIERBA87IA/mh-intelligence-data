@@ -1,5 +1,65 @@
 [
   {
+    "titulo": "State of Open Source on Hugging Face: Fall 2026",
+    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "fecha": "Mon, 30 Nov 2026 22:15:02 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "How agents are reshaping software engineering",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "fecha": "Mon, 30 Nov 2026 17:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
+    "titulo": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "link": "https://huggingface.co/blog/allenai/olmicro",
+    "fecha": "Mon, 30 Nov 2026 16:17:39 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "fecha": "Mon, 30 Nov 2026 15:10:01 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "We're rolling out a new model training control for Search Services History.",
+    "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "fecha": "Mon, 30 Nov 2026 15:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
+    "titulo": "AutoFA: Towards Targeted AI Improvement",
+    "link": "https://huggingface.co/blog/nvidia/autofa",
+    "fecha": "Mon, 30 Nov 2026 13:56:10 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "Edge AI in wonderland",
+    "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "fecha": "Mon, 30 Nov 2026 11:16:32 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "Netomi unlocks the agentic web for the enterprise",
+    "link": "https://openai.com/business/customer-stories/netomi-2026",
+    "fecha": "Mon, 30 Nov 2026 08:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "People must remain in control of the future",
+    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "fecha": "Mon, 30 Nov 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "fecha": "Mon, 30 Nov 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
     "titulo": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
     "link": "https://huggingface.co/blog/video-trainium3",
     "fecha": "Fri, 27 Nov 2026 00:00:00 +0000",
@@ -72,14 +132,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "How iFood scales coding agents across 15,000 repositories",
-    "link": "https://openai.com/business/customer-stories/ifood",
+    "titulo": "Clay helps sales teams win with Codex and ChatGPT",
+    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "fecha": "Tue, 24 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Clay helps sales teams win with Codex and ChatGPT",
-    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "titulo": "How iFood scales coding agents across 15,000 repositories",
+    "link": "https://openai.com/business/customer-stories/ifood",
     "fecha": "Tue, 24 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -174,26 +234,26 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "See PR scans in action",
-    "link": "https://openai.com/business/learn/pr-scans-demo",
-    "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
     "titulo": "Deploying Daybreak Red",
     "link": "https://openai.com/business/learn/deploying-daybreak-red",
     "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Explore the Codex Security Plugin",
-    "link": "https://openai.com/business/learn/codex-security-plugin-demo",
+    "titulo": "See PR scans in action",
+    "link": "https://openai.com/business/learn/pr-scans-demo",
     "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
     "titulo": "Get started with Daybreak Blue",
     "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Explore the Codex Security Plugin",
+    "link": "https://openai.com/business/learn/codex-security-plugin-demo",
     "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -354,14 +414,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Advancing computer-use agents for healthcare teams",
-    "link": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+    "titulo": "More ways to move care forward with ChatGPT for Healthcare",
+    "link": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
     "fecha": "Mon, 16 Nov 2026 06:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "More ways to move care forward with ChatGPT for Healthcare",
-    "link": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+    "titulo": "Advancing computer-use agents for healthcare teams",
+    "link": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
     "fecha": "Mon, 16 Nov 2026 06:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -417,66 +477,6 @@
     "titulo": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
     "link": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
     "fecha": "Fri, 13 Nov 2026 14:05:22 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Shield helps technicians hand off legacy portal work with OpenAI",
-    "link": "https://openai.com/business/customer-stories/shield",
-    "fecha": "Fri, 13 Nov 2026 08:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-    "link": "https://openai.com/business/customer-stories/amplitude",
-    "fecha": "Thu, 12 Nov 2026 20:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-    "link": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-    "fecha": "Thu, 12 Nov 2026 19:07:35 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-    "link": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-    "fecha": "Thu, 12 Nov 2026 18:00:00 +0000",
-    "fuente": "Google AI"
-  },
-  {
-    "titulo": "Gondola doubles revenue as its team builds more with Codex",
-    "link": "https://openai.com/business/customer-stories/gondola",
-    "fecha": "Thu, 12 Nov 2026 12:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Holiday Extras is rethinking what it can build with Codex",
-    "link": "https://openai.com/business/customer-stories/holidays-extras-codex",
-    "fecha": "Thu, 12 Nov 2026 09:30:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Supporting research on AI and children’s safety",
-    "link": "https://openai.com/index/children-first-declaration",
-    "fecha": "Thu, 12 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "ChatGPT Ads increases its market presence in 44 countries",
-    "link": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-    "fecha": "Thu, 12 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Gilbert + Tobin rethinks the business of law with AI",
-    "link": "https://openai.com/index/gilbert-tobin-sam-nickless",
-    "fecha": "Thu, 12 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-    "link": "https://huggingface.co/blog/3d-lora-finetuning",
-    "fecha": "Thu, 12 Nov 2026 00:00:00 +0000",
     "fuente": "Hugging Face - Blog"
   }
 ]
