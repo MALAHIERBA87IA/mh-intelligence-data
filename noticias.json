@@ -1,5 +1,41 @@
 [
   {
+    "titulo": "The demand for frontier intelligence",
+    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "fecha": "Wed, 02 Dec 2026 20:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "link": "https://huggingface.co/blog/allenai/molmoweb2",
+    "fecha": "Wed, 02 Dec 2026 15:59:23 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "fecha": "Wed, 02 Dec 2026 15:06:47 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "fecha": "Wed, 02 Dec 2026 01:05:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Bringing dots to more people in ChatGPT",
+    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "fecha": "Wed, 02 Dec 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Voice Code Bench joins the Open ASR Leaderboard",
+    "link": "https://huggingface.co/blog/voice-code-bench",
+    "fecha": "Wed, 02 Dec 2026 00:00:00 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
     "titulo": "OpenAI and AWS expand partnership at re:Invent",
     "link": "https://openai.com/index/openai-aws-reinvent-2026",
     "fecha": "Tue, 01 Dec 2026 16:30:00 +0000",
@@ -264,14 +300,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Explore the Codex Security Plugin",
-    "link": "https://openai.com/business/learn/codex-security-plugin-demo",
+    "titulo": "Get started with Daybreak Blue",
+    "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
     "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Get started with Daybreak Blue",
-    "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "titulo": "Explore the Codex Security Plugin",
+    "link": "https://openai.com/business/learn/codex-security-plugin-demo",
     "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -306,14 +342,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Research acceleration: The jagged frontier",
-    "link": "https://openai.com/index/research-acceleration-jagged-frontier",
+    "titulo": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+    "link": "https://openai.com/business/customer-stories/sumitomo-life",
     "fecha": "Wed, 18 Nov 2026 08:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-    "link": "https://openai.com/business/customer-stories/sumitomo-life",
+    "titulo": "Research acceleration: The jagged frontier",
+    "link": "https://openai.com/index/research-acceleration-jagged-frontier",
     "fecha": "Wed, 18 Nov 2026 08:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -378,14 +414,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Astra for Law leads in legal intelligence",
-    "link": "https://openai.com/index/astra-law-6-2",
+    "titulo": "Introducing OpenAI for Chile",
+    "link": "https://openai.com/index/introducing-openai-for-chile",
     "fecha": "Tue, 17 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Introducing OpenAI for Chile",
-    "link": "https://openai.com/index/introducing-openai-for-chile",
+    "titulo": "Astra for Law leads in legal intelligence",
+    "link": "https://openai.com/index/astra-law-6-2",
     "fecha": "Tue, 17 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -442,41 +478,5 @@
     "link": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
     "fecha": "Mon, 16 Nov 2026 06:00:00 +0000",
     "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "The King’s Trust and OpenAI launch £1m partnership",
-    "link": "https://openai.com/index/the-kings-trust-and-openai",
-    "fecha": "Mon, 16 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "At Holiday Extras, dots get to work before anyone asks",
-    "link": "https://openai.com/business/customer-stories/holiday-extras-dots",
-    "fecha": "Mon, 16 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-    "link": "https://huggingface.co/blog/openrouter",
-    "fecha": "Mon, 16 Nov 2026 00:00:00 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "A step toward defining the Standard Model on a lattice",
-    "link": "https://openai.com/index/step-toward-defining-the-standard-model",
-    "fecha": "Sun, 15 Nov 2026 22:00:01 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Our new blog for science",
-    "link": "https://openai.com/index/our-new-blog-for-science",
-    "fecha": "Sun, 15 Nov 2026 22:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-    "link": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
-    "fecha": "Fri, 13 Nov 2026 18:00:39 +0000",
-    "fuente": "Hugging Face - Blog"
   }
 ]
