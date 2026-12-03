@@ -1,7 +1,19 @@
 [
   {
+    "titulo": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "fecha": "Thu, 03 Dec 2026 05:01:31 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
     "titulo": "The demand for frontier intelligence",
     "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "fecha": "Wed, 02 Dec 2026 20:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "link": "https://openai.com/business/customer-stories/leave-a-nest",
     "fecha": "Wed, 02 Dec 2026 20:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -18,9 +30,27 @@
     "fuente": "Hugging Face - Blog"
   },
   {
+    "titulo": "Joint statement on transition to post-quantum cryptography",
+    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "fecha": "Wed, 02 Dec 2026 08:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
     "titulo": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
     "link": "https://openai.com/index/expanding-our-salesforce-partnership",
     "fecha": "Wed, 02 Dec 2026 01:05:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "link": "https://openai.com/business/customer-stories/godaddy",
+    "fecha": "Wed, 02 Dec 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Momentic builds software tests that adapt as products change",
+    "link": "https://openai.com/business/customer-stories/momentic",
+    "fecha": "Wed, 02 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
@@ -180,8 +210,8 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "How Intentful uses dots to make more time for growth",
-    "link": "https://openai.com/business/customer-stories/intentful-dots",
+    "titulo": "How iFood scales coding agents across 15,000 repositories",
+    "link": "https://openai.com/business/customer-stories/ifood",
     "fecha": "Tue, 24 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -192,8 +222,8 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "How iFood scales coding agents across 15,000 repositories",
-    "link": "https://openai.com/business/customer-stories/ifood",
+    "titulo": "How Intentful uses dots to make more time for growth",
+    "link": "https://openai.com/business/customer-stories/intentful-dots",
     "fecha": "Tue, 24 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -342,14 +372,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-    "link": "https://openai.com/business/customer-stories/sumitomo-life",
+    "titulo": "Research acceleration: The jagged frontier",
+    "link": "https://openai.com/index/research-acceleration-jagged-frontier",
     "fecha": "Wed, 18 Nov 2026 08:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Research acceleration: The jagged frontier",
-    "link": "https://openai.com/index/research-acceleration-jagged-frontier",
+    "titulo": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+    "link": "https://openai.com/business/customer-stories/sumitomo-life",
     "fecha": "Wed, 18 Nov 2026 08:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -414,14 +444,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Introducing OpenAI for Chile",
-    "link": "https://openai.com/index/introducing-openai-for-chile",
+    "titulo": "Astra for Law leads in legal intelligence",
+    "link": "https://openai.com/index/astra-law-6-2",
     "fecha": "Tue, 17 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Astra for Law leads in legal intelligence",
-    "link": "https://openai.com/index/astra-law-6-2",
+    "titulo": "Introducing OpenAI for Chile",
+    "link": "https://openai.com/index/introducing-openai-for-chile",
     "fecha": "Tue, 17 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -447,36 +477,6 @@
     "titulo": "Science at the Frontier: How scientists use ChatGPT",
     "link": "https://openai.com/index/science-at-the-frontier",
     "fecha": "Mon, 16 Nov 2026 12:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "How Revolut raises ambition without lowering the bar",
-    "link": "https://openai.com/business/customer-stories/revolut",
-    "fecha": "Mon, 16 Nov 2026 09:30:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "LVMH’s Media Division announces strategic partnership with OpenAI",
-    "link": "https://openai.com/index/lvmh-media-division-partnership",
-    "fecha": "Mon, 16 Nov 2026 09:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Our first phase of embedded assessments",
-    "link": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-    "fecha": "Mon, 16 Nov 2026 08:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "More ways to move care forward with ChatGPT for Healthcare",
-    "link": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-    "fecha": "Mon, 16 Nov 2026 06:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Advancing computer-use agents for healthcare teams",
-    "link": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-    "fecha": "Mon, 16 Nov 2026 06:00:00 +0000",
     "fuente": "OpenAI News"
   }
 ]
