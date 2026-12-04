@@ -1,5 +1,53 @@
 [
   {
+    "titulo": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "link": "https://huggingface.co/blog/qwen4",
+    "fecha": "Fri, 04 Dec 2026 00:00:00 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "Introducing mid-conversation instructions in the Gemini API",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "fecha": "Thu, 03 Dec 2026 18:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
+    "titulo": "The latest AI news we announced in November 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "fecha": "Thu, 03 Dec 2026 17:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
+    "titulo": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "link": "https://huggingface.co/blog/allenai/molmo3",
+    "fecha": "Thu, 03 Dec 2026 15:55:32 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "link": "https://openai.com/business/customer-stories/intuit",
+    "fecha": "Thu, 03 Dec 2026 14:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "3 Gemini holiday trends — and prompts to try",
+    "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "fecha": "Thu, 03 Dec 2026 14:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
+    "titulo": "How we measure alignment",
+    "link": "https://openai.com/index/how-we-measure-alignment",
+    "fecha": "Thu, 03 Dec 2026 12:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Pillsbury is rethinking access to its collective legal knowledge",
+    "link": "https://openai.com/business/customer-stories/pillsbury",
+    "fecha": "Thu, 03 Dec 2026 08:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
     "titulo": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
     "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
     "fecha": "Thu, 03 Dec 2026 05:01:31 +0000",
@@ -144,6 +192,12 @@
     "fuente": "OpenAI News"
   },
   {
+    "titulo": "Evaluating agents entirely on the Hub",
+    "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "fecha": "Sat, 28 Nov 2026 00:00:00 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
     "titulo": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
     "link": "https://huggingface.co/blog/video-trainium3",
     "fecha": "Fri, 27 Nov 2026 00:00:00 +0000",
@@ -210,14 +264,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "How iFood scales coding agents across 15,000 repositories",
-    "link": "https://openai.com/business/customer-stories/ifood",
+    "titulo": "Clay helps sales teams win with Codex and ChatGPT",
+    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "fecha": "Tue, 24 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Clay helps sales teams win with Codex and ChatGPT",
-    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "titulo": "How iFood scales coding agents across 15,000 repositories",
+    "link": "https://openai.com/business/customer-stories/ifood",
     "fecha": "Tue, 24 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -318,26 +372,26 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Deploying Daybreak Red",
-    "link": "https://openai.com/business/learn/deploying-daybreak-red",
-    "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "See PR scans in action",
-    "link": "https://openai.com/business/learn/pr-scans-demo",
-    "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
     "titulo": "Get started with Daybreak Blue",
     "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
     "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
+    "titulo": "Deploying Daybreak Red",
+    "link": "https://openai.com/business/learn/deploying-daybreak-red",
+    "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
     "titulo": "Explore the Codex Security Plugin",
     "link": "https://openai.com/business/learn/codex-security-plugin-demo",
+    "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "See PR scans in action",
+    "link": "https://openai.com/business/learn/pr-scans-demo",
     "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -396,14 +450,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-    "link": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+    "titulo": "Advancing chip design with OpenAI models",
+    "link": "https://openai.com/index/advancing-chip-design-with-our-models",
     "fecha": "Wed, 18 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Advancing chip design with OpenAI models",
-    "link": "https://openai.com/index/advancing-chip-design-with-our-models",
+    "titulo": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+    "link": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
     "fecha": "Wed, 18 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -423,60 +477,6 @@
     "titulo": "Introducing GPT-6.2 Astra and Sol",
     "link": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
     "fecha": "Tue, 17 Nov 2026 17:45:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Put Gemini to work for you",
-    "link": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-    "fecha": "Tue, 17 Nov 2026 17:00:00 +0000",
-    "fuente": "Google AI"
-  },
-  {
-    "titulo": "Introducing ChatGPT for Sales",
-    "link": "https://openai.com/index/introducing-chatgpt-for-sales",
-    "fecha": "Tue, 17 Nov 2026 08:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Strengthening NATO and allied cyber defenses with AI",
-    "link": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-    "fecha": "Tue, 17 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Astra for Law leads in legal intelligence",
-    "link": "https://openai.com/index/astra-law-6-2",
-    "fecha": "Tue, 17 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Introducing OpenAI for Chile",
-    "link": "https://openai.com/index/introducing-openai-for-chile",
-    "fecha": "Tue, 17 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Broadening access to AI for scientists",
-    "link": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-    "fecha": "Mon, 16 Nov 2026 17:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Strengthening the fight against online child sexual abuse with new tools and support",
-    "link": "https://openai.com/index/strengthening-online-child-safety",
-    "fecha": "Mon, 16 Nov 2026 17:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "New Ask Maps features to help with holiday travel and prep",
-    "link": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-    "fecha": "Mon, 16 Nov 2026 14:00:00 +0000",
-    "fuente": "Google AI"
-  },
-  {
-    "titulo": "Science at the Frontier: How scientists use ChatGPT",
-    "link": "https://openai.com/index/science-at-the-frontier",
-    "fecha": "Mon, 16 Nov 2026 12:00:00 +0000",
     "fuente": "OpenAI News"
   }
 ]
