@@ -1,5 +1,41 @@
 [
   {
+    "titulo": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "link": "https://huggingface.co/blog/allenai/specter3",
+    "fecha": "Tue, 08 Dec 2026 20:06:21 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "Scaling a coordinated response to critical vulnerabilities",
+    "link": "https://openai.com/index/vulnerability-response-with-ai",
+    "fecha": "Tue, 08 Dec 2026 18:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "fecha": "Tue, 08 Dec 2026 17:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
+    "titulo": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "fecha": "Tue, 08 Dec 2026 17:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
+    "titulo": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "fecha": "Tue, 08 Dec 2026 08:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Millennium expands access to OpenAI models and expertise",
+    "link": "https://openai.com/index/millennium-expands-openai-access",
+    "fecha": "Tue, 08 Dec 2026 05:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
     "titulo": "Post-quantum SSH on the Hub",
     "link": "https://huggingface.co/blog/ssh-post-quantum",
     "fecha": "Tue, 08 Dec 2026 00:00:00 +0000",
@@ -306,14 +342,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "How Intentful uses dots to make more time for growth",
-    "link": "https://openai.com/business/customer-stories/intentful-dots",
+    "titulo": "Clay helps sales teams win with Codex and ChatGPT",
+    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "fecha": "Tue, 24 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Clay helps sales teams win with Codex and ChatGPT",
-    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "titulo": "How Intentful uses dots to make more time for growth",
+    "link": "https://openai.com/business/customer-stories/intentful-dots",
     "fecha": "Tue, 24 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -414,12 +450,6 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Deploying Daybreak Red",
-    "link": "https://openai.com/business/learn/deploying-daybreak-red",
-    "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
     "titulo": "See PR scans in action",
     "link": "https://openai.com/business/learn/pr-scans-demo",
     "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
@@ -438,45 +468,15 @@
     "fuente": "OpenAI News"
   },
   {
+    "titulo": "Deploying Daybreak Red",
+    "link": "https://openai.com/business/learn/deploying-daybreak-red",
+    "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
     "titulo": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
     "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
     "fecha": "Wed, 18 Nov 2026 19:54:56 +0000",
     "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Why your fine-tuning job takes longer than the FLOPs say",
-    "link": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-    "fecha": "Wed, 18 Nov 2026 18:53:43 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "The Gemini app is now available on lower-memory Android devices.",
-    "link": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-    "fecha": "Wed, 18 Nov 2026 17:00:00 +0000",
-    "fuente": "Google AI"
-  },
-  {
-    "titulo": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-    "link": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-    "fecha": "Wed, 18 Nov 2026 15:00:23 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "The Silent Consensus",
-    "link": "https://openai.com/index/the-silent-consensus",
-    "fecha": "Wed, 18 Nov 2026 10:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-    "link": "https://openai.com/business/customer-stories/sumitomo-life",
-    "fecha": "Wed, 18 Nov 2026 08:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Research acceleration: The jagged frontier",
-    "link": "https://openai.com/index/research-acceleration-jagged-frontier",
-    "fecha": "Wed, 18 Nov 2026 08:00:00 +0000",
-    "fuente": "OpenAI News"
   }
 ]
