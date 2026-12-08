@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Post-quantum SSH on the Hub",
+    "link": "https://huggingface.co/blog/ssh-post-quantum",
+    "fecha": "Tue, 08 Dec 2026 00:00:00 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
     "titulo": "Join Google and Kaggle’s new AI Evaluation Intensive",
     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
     "fecha": "Mon, 07 Dec 2026 18:00:00 +0000",
@@ -300,6 +306,12 @@
     "fuente": "OpenAI News"
   },
   {
+    "titulo": "How Intentful uses dots to make more time for growth",
+    "link": "https://openai.com/business/customer-stories/intentful-dots",
+    "fecha": "Tue, 24 Nov 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
     "titulo": "Clay helps sales teams win with Codex and ChatGPT",
     "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "fecha": "Tue, 24 Nov 2026 00:00:00 +0000",
@@ -308,12 +320,6 @@
   {
     "titulo": "How iFood scales coding agents across 15,000 repositories",
     "link": "https://openai.com/business/customer-stories/ifood",
-    "fecha": "Tue, 24 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "How Intentful uses dots to make more time for growth",
-    "link": "https://openai.com/business/customer-stories/intentful-dots",
     "fecha": "Tue, 24 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -408,14 +414,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "See PR scans in action",
-    "link": "https://openai.com/business/learn/pr-scans-demo",
+    "titulo": "Deploying Daybreak Red",
+    "link": "https://openai.com/business/learn/deploying-daybreak-red",
     "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Deploying Daybreak Red",
-    "link": "https://openai.com/business/learn/deploying-daybreak-red",
+    "titulo": "See PR scans in action",
+    "link": "https://openai.com/business/learn/pr-scans-demo",
     "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -470,12 +476,6 @@
   {
     "titulo": "Research acceleration: The jagged frontier",
     "link": "https://openai.com/index/research-acceleration-jagged-frontier",
-    "fecha": "Wed, 18 Nov 2026 08:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Inside the Codex sandbox",
-    "link": "https://openai.com/index/inside-the-codex-sandbox",
     "fecha": "Wed, 18 Nov 2026 08:00:00 +0000",
     "fuente": "OpenAI News"
   }
