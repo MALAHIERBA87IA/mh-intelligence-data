@@ -1,5 +1,47 @@
 [
   {
+    "titulo": "Our work with the Farm Bureau to support U.S. farmers",
+    "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+    "fecha": "Thu, 10 Dec 2026 16:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
+    "titulo": "Training the next Olmo with Google Cloud TPUs",
+    "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "fecha": "Thu, 10 Dec 2026 15:05:52 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "Investing in San Francisco",
+    "link": "https://openai.com/index/investing-in-san-francisco-housing",
+    "fecha": "Thu, 10 Dec 2026 15:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Honoring human rights defenders",
+    "link": "https://openai.com/index/honoring-human-rights-defenders",
+    "fecha": "Thu, 10 Dec 2026 14:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+    "fecha": "Thu, 10 Dec 2026 09:18:08 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "Phonon TTS now speaks 15 languages",
+    "link": "https://huggingface.co/blog/phonon-15-languages",
+    "fecha": "Thu, 10 Dec 2026 00:00:00 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "fecha": "Thu, 10 Dec 2026 00:00:00 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
     "titulo": "Try your Google AI Ultra plan in eligible coding agents",
     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
     "fecha": "Wed, 09 Dec 2026 22:30:00 +0000",
@@ -222,14 +264,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Bringing dots to more people in ChatGPT",
-    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "titulo": "Momentic builds software tests that adapt as products change",
+    "link": "https://openai.com/business/customer-stories/momentic",
     "fecha": "Wed, 02 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Momentic builds software tests that adapt as products change",
-    "link": "https://openai.com/business/customer-stories/momentic",
+    "titulo": "Bringing dots to more people in ChatGPT",
+    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
     "fecha": "Wed, 02 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -390,12 +432,6 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Clay helps sales teams win with Codex and ChatGPT",
-    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "fecha": "Tue, 24 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
     "titulo": "How iFood scales coding agents across 15,000 repositories",
     "link": "https://openai.com/business/customer-stories/ifood",
     "fecha": "Tue, 24 Nov 2026 00:00:00 +0000",
@@ -404,6 +440,12 @@
   {
     "titulo": "How Intentful uses dots to make more time for growth",
     "link": "https://openai.com/business/customer-stories/intentful-dots",
+    "fecha": "Tue, 24 Nov 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Clay helps sales teams win with Codex and ChatGPT",
+    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
     "fecha": "Tue, 24 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -436,47 +478,5 @@
     "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
     "fecha": "Mon, 23 Nov 2026 08:00:00 +0000",
     "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "How to build and maintain an agentic evaluation",
-    "link": "https://huggingface.co/blog/agentic-evals",
-    "fecha": "Mon, 23 Nov 2026 00:00:00 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Perplexity and Intelligence",
-    "link": "https://openai.com/index/perplexity-and-intelligence",
-    "fecha": "Sun, 22 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Combatting adversarial distillation",
-    "link": "https://openai.com/index/combatting-adversarial-distillation",
-    "fecha": "Fri, 20 Nov 2026 10:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Hebbia sees improvements in financial research with GPT-6 Astra",
-    "link": "https://openai.com/business/customer-stories/hebbia",
-    "fecha": "Fri, 20 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Can AI help scientists identify promising drug candidates?",
-    "link": "https://openai.com/index/introducing-medchembench",
-    "fecha": "Fri, 20 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-    "link": "https://huggingface.co/blog/inkling2mini",
-    "fecha": "Fri, 20 Nov 2026 00:00:00 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-    "link": "https://huggingface.co/blog/harness-adapters-at-scale",
-    "fecha": "Fri, 20 Nov 2026 00:00:00 +0000",
-    "fuente": "Hugging Face - Blog"
   }
 ]
