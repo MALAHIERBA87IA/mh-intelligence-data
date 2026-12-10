@@ -1,5 +1,53 @@
 [
   {
+    "titulo": "Try your Google AI Ultra plan in eligible coding agents",
+    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "fecha": "Wed, 09 Dec 2026 22:30:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
+    "titulo": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "fecha": "Wed, 09 Dec 2026 19:14:53 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "fecha": "Wed, 09 Dec 2026 18:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "fecha": "Wed, 09 Dec 2026 17:04:49 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "We’re co-designing an AI research assistant for policymakers.",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+    "fecha": "Wed, 09 Dec 2026 17:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
+    "titulo": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "fecha": "Wed, 09 Dec 2026 16:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "How much water and electricity does AI use?",
+    "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "fecha": "Wed, 09 Dec 2026 09:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "link": "https://huggingface.co/blog/recall-eval",
+    "fecha": "Wed, 09 Dec 2026 00:00:00 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
     "titulo": "SPECTER3: Embeddings for scientific search and patent retrieval",
     "link": "https://huggingface.co/blog/allenai/specter3",
     "fecha": "Tue, 08 Dec 2026 20:06:21 +0000",
@@ -174,14 +222,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Momentic builds software tests that adapt as products change",
-    "link": "https://openai.com/business/customer-stories/momentic",
+    "titulo": "Bringing dots to more people in ChatGPT",
+    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
     "fecha": "Wed, 02 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Bringing dots to more people in ChatGPT",
-    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "titulo": "Momentic builds software tests that adapt as products change",
+    "link": "https://openai.com/business/customer-stories/momentic",
     "fecha": "Wed, 02 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -348,14 +396,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "How Intentful uses dots to make more time for growth",
-    "link": "https://openai.com/business/customer-stories/intentful-dots",
+    "titulo": "How iFood scales coding agents across 15,000 repositories",
+    "link": "https://openai.com/business/customer-stories/ifood",
     "fecha": "Tue, 24 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "How iFood scales coding agents across 15,000 repositories",
-    "link": "https://openai.com/business/customer-stories/ifood",
+    "titulo": "How Intentful uses dots to make more time for growth",
+    "link": "https://openai.com/business/customer-stories/intentful-dots",
     "fecha": "Tue, 24 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -429,54 +477,6 @@
     "titulo": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
     "link": "https://huggingface.co/blog/harness-adapters-at-scale",
     "fecha": "Fri, 20 Nov 2026 00:00:00 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Introducing Tool Retrieval in the Gemini API",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-    "fecha": "Thu, 19 Nov 2026 18:00:00 +0000",
-    "fuente": "Google AI"
-  },
-  {
-    "titulo": "Walter Isaacson on curiosity and creativity in the AI age.",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-    "fecha": "Thu, 19 Nov 2026 17:00:00 +0000",
-    "fuente": "Google AI"
-  },
-  {
-    "titulo": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-    "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-    "fecha": "Thu, 19 Nov 2026 08:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "See PR scans in action",
-    "link": "https://openai.com/business/learn/pr-scans-demo",
-    "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Get started with Daybreak Blue",
-    "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-    "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Explore the Codex Security Plugin",
-    "link": "https://openai.com/business/learn/codex-security-plugin-demo",
-    "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Deploying Daybreak Red",
-    "link": "https://openai.com/business/learn/deploying-daybreak-red",
-    "fecha": "Thu, 19 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-    "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-    "fecha": "Wed, 18 Nov 2026 19:54:56 +0000",
     "fuente": "Hugging Face - Blog"
   }
 ]
