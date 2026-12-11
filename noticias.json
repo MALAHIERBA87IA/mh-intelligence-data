@@ -1,5 +1,17 @@
 [
   {
+    "titulo": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "link": "https://huggingface.co/blog/training-swarms-part-2",
+    "fecha": "Fri, 11 Dec 2026 00:00:00 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "link": "https://huggingface.co/blog/hf-s3ream",
+    "fecha": "Fri, 11 Dec 2026 00:00:00 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
     "titulo": "The Open Data Behind Nemotron Models",
     "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
     "fecha": "Thu, 10 Dec 2026 19:15:09 +0000",
@@ -465,18 +477,6 @@
     "titulo": "GPT-6 models demonstrate intrinsic protein-design capabilities",
     "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
     "fecha": "Tue, 24 Nov 2026 13:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Searching for distant planets with Astra",
-    "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "fecha": "Tue, 24 Nov 2026 11:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Clay helps sales teams win with Codex and ChatGPT",
-    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "fecha": "Tue, 24 Nov 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   }
 ]
