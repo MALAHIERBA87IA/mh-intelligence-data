@@ -1,5 +1,17 @@
 [
   {
+    "titulo": "Introducing GPT‑6.3 Astra",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "fecha": "Fri, 11 Dec 2026 19:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "fecha": "Fri, 11 Dec 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
     "titulo": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
     "link": "https://huggingface.co/blog/training-swarms-part-2",
     "fecha": "Fri, 11 Dec 2026 00:00:00 +0000",
@@ -466,17 +478,5 @@
     "link": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
     "fecha": "Tue, 24 Nov 2026 16:34:13 +0000",
     "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "How Gemini is changing the game for Golden State's organization and fans.",
-    "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-    "fecha": "Tue, 24 Nov 2026 16:00:00 +0000",
-    "fuente": "Google AI"
-  },
-  {
-    "titulo": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "fecha": "Tue, 24 Nov 2026 13:00:00 +0000",
-    "fuente": "OpenAI News"
   }
 ]
