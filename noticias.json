@@ -1,5 +1,53 @@
 [
   {
+    "titulo": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "fecha": "Mon, 14 Dec 2026 21:49:44 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "link": "https://openai.com/index/norad-tracks-santa-2026",
+    "fecha": "Mon, 14 Dec 2026 20:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Meet Skydive",
+    "link": "https://openai.com/index/meet-skydive",
+    "fecha": "Mon, 14 Dec 2026 18:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Is insurance the answer?",
+    "link": "https://openai.com/index/is-insurance-the-answer",
+    "fecha": "Mon, 14 Dec 2026 18:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Preserving human understanding in the age of superintelligence",
+    "link": "https://openai.com/index/preserving-human-understanding",
+    "fecha": "Mon, 14 Dec 2026 12:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "How teams across MIXI build software with Codex",
+    "link": "https://openai.com/business/customer-stories/mixi-codex",
+    "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
     "titulo": "Introducing GPT‑6.3 Astra",
     "link": "https://openai.com/index/introducing-gpt-6-3-astra",
     "fecha": "Fri, 11 Dec 2026 19:00:00 +0000",
@@ -330,14 +378,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Bringing dots to more people in ChatGPT",
-    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "titulo": "Momentic builds software tests that adapt as products change",
+    "link": "https://openai.com/business/customer-stories/momentic",
     "fecha": "Wed, 02 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Momentic builds software tests that adapt as products change",
-    "link": "https://openai.com/business/customer-stories/momentic",
+    "titulo": "Bringing dots to more people in ChatGPT",
+    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
     "fecha": "Wed, 02 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -429,54 +477,6 @@
     "titulo": "Evaluating agents entirely on the Hub",
     "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
     "fecha": "Sat, 28 Nov 2026 00:00:00 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "link": "https://huggingface.co/blog/video-trainium3",
-    "fecha": "Fri, 27 Nov 2026 00:00:00 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "fecha": "Thu, 26 Nov 2026 11:37:17 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-    "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-    "fecha": "Thu, 26 Nov 2026 05:05:36 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-    "link": "https://huggingface.co/blog/training-swarms",
-    "fecha": "Thu, 26 Nov 2026 00:00:00 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Where scientists draw the line on AI agents",
-    "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-    "fecha": "Wed, 25 Nov 2026 18:52:55 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "An Indic Voice Agent with CUGA",
-    "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-    "fecha": "Wed, 25 Nov 2026 10:22:09 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-    "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-    "fecha": "Wed, 25 Nov 2026 00:00:00 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-    "link": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-    "fecha": "Tue, 24 Nov 2026 16:34:13 +0000",
     "fuente": "Hugging Face - Blog"
   }
 ]
