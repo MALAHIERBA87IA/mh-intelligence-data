@@ -1,5 +1,83 @@
 [
   {
+    "titulo": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "fecha": "Tue, 15 Dec 2026 18:00:53 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "The judgement bubble",
+    "link": "https://openai.com/index/the-judgement-bubble",
+    "fecha": "Tue, 15 Dec 2026 18:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Dynamic Weird Machine Programming",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "fecha": "Tue, 15 Dec 2026 18:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "A more helpful creative agent in Google Flow",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "fecha": "Tue, 15 Dec 2026 18:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
+    "titulo": "How Gemini 4 is helping scientists accelerate their research",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "fecha": "Tue, 15 Dec 2026 17:30:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
+    "titulo": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "fecha": "Tue, 15 Dec 2026 15:47:52 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "fecha": "Tue, 15 Dec 2026 15:13:08 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "How scientists really use AI, according to new data",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "fecha": "Tue, 15 Dec 2026 15:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
+    "titulo": "3 things we learned from 60 million AI interactions",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "fecha": "Tue, 15 Dec 2026 14:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
+    "titulo": "How Meesho lets AI clear low-risk pull requests",
+    "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "fecha": "Tue, 15 Dec 2026 08:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "AI use is accelerating. So is the gap between companies.",
+    "link": "https://openai.com/index/enterprise-ai-in-2027",
+    "fecha": "Tue, 15 Dec 2026 06:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "link": "https://huggingface.co/blog/diffusersjs",
+    "fecha": "Tue, 15 Dec 2026 00:00:00 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "link": "https://huggingface.co/blog/phonon-small",
+    "fecha": "Tue, 15 Dec 2026 00:00:00 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
     "titulo": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
     "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
     "fecha": "Mon, 14 Dec 2026 21:49:44 +0000",
@@ -30,8 +108,8 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "How teams across MIXI build software with Codex",
-    "link": "https://openai.com/business/customer-stories/mixi-codex",
+    "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -42,8 +120,8 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "titulo": "How teams across MIXI build software with Codex",
+    "link": "https://openai.com/business/customer-stories/mixi-codex",
     "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -216,14 +294,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-    "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "titulo": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
     "fecha": "Tue, 08 Dec 2026 17:00:00 +0000",
     "fuente": "Google AI"
   },
   {
-    "titulo": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "titulo": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
     "fecha": "Tue, 08 Dec 2026 17:00:00 +0000",
     "fuente": "Google AI"
   },
@@ -400,83 +478,5 @@
     "link": "https://openai.com/index/openai-aws-reinvent-2026",
     "fecha": "Tue, 01 Dec 2026 16:30:00 +0000",
     "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
-    "fecha": "Tue, 01 Dec 2026 15:56:55 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-    "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-    "fecha": "Tue, 01 Dec 2026 15:50:26 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "State of Open Source on Hugging Face: Fall 2026",
-    "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-    "fecha": "Mon, 30 Nov 2026 22:15:02 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "How agents are reshaping software engineering",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-    "fecha": "Mon, 30 Nov 2026 17:00:00 +0000",
-    "fuente": "Google AI"
-  },
-  {
-    "titulo": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-    "link": "https://huggingface.co/blog/allenai/olmicro",
-    "fecha": "Mon, 30 Nov 2026 16:17:39 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-    "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "fecha": "Mon, 30 Nov 2026 15:10:01 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "We're rolling out a new model training control for Search Services History.",
-    "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-    "fecha": "Mon, 30 Nov 2026 15:00:00 +0000",
-    "fuente": "Google AI"
-  },
-  {
-    "titulo": "AutoFA: Towards Targeted AI Improvement",
-    "link": "https://huggingface.co/blog/nvidia/autofa",
-    "fecha": "Mon, 30 Nov 2026 13:56:10 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Edge AI in wonderland",
-    "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-    "fecha": "Mon, 30 Nov 2026 11:16:32 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Netomi unlocks the agentic web for the enterprise",
-    "link": "https://openai.com/business/customer-stories/netomi-2026",
-    "fecha": "Mon, 30 Nov 2026 08:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "People must remain in control of the future",
-    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-    "fecha": "Mon, 30 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Smart Biz iT builds a cyber coach for small businesses with dots",
-    "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-    "fecha": "Mon, 30 Nov 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Evaluating agents entirely on the Hub",
-    "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
-    "fecha": "Sat, 28 Nov 2026 00:00:00 +0000",
-    "fuente": "Hugging Face - Blog"
   }
 ]
