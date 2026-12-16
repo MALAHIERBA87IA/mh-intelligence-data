@@ -1,9 +1,33 @@
 [
   {
+    "titulo": "Advancing frontier cyber defense with Gemini Titanium",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "fecha": "Wed, 16 Dec 2026 16:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
+    "titulo": "Hugging Face Memo Series",
+    "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "fecha": "Wed, 16 Dec 2026 12:20:44 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
     "titulo": "How Deutsche Telekom turns conversation into connection",
     "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "fecha": "Wed, 16 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "How Brex is testing Daybreak to speed up security reviews",
+    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "fecha": "Wed, 16 Dec 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "link": "https://huggingface.co/blog/tokenizers-v1-release",
+    "fecha": "Wed, 16 Dec 2026 00:00:00 +0000",
+    "fuente": "Hugging Face - Blog"
   },
   {
     "titulo": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
@@ -114,6 +138,12 @@
     "fuente": "OpenAI News"
   },
   {
+    "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
     "titulo": "How teams across MIXI build software with Codex",
     "link": "https://openai.com/business/customer-stories/mixi-codex",
     "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
@@ -122,12 +152,6 @@
   {
     "titulo": "At CodeRabbit, a designer turns ideas into software with Codex",
     "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-    "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -300,14 +324,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "titulo": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
     "fecha": "Tue, 08 Dec 2026 17:00:00 +0000",
     "fuente": "Google AI"
   },
   {
-    "titulo": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-    "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "titulo": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
     "fecha": "Tue, 08 Dec 2026 17:00:00 +0000",
     "fuente": "Google AI"
   },
@@ -454,29 +478,5 @@
     "link": "https://openai.com/index/expanding-our-salesforce-partnership",
     "fecha": "Wed, 02 Dec 2026 01:05:00 +0000",
     "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-    "link": "https://openai.com/business/customer-stories/godaddy",
-    "fecha": "Wed, 02 Dec 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Momentic builds software tests that adapt as products change",
-    "link": "https://openai.com/business/customer-stories/momentic",
-    "fecha": "Wed, 02 Dec 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Bringing dots to more people in ChatGPT",
-    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "fecha": "Wed, 02 Dec 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Voice Code Bench joins the Open ASR Leaderboard",
-    "link": "https://huggingface.co/blog/voice-code-bench",
-    "fecha": "Wed, 02 Dec 2026 00:00:00 +0000",
-    "fuente": "Hugging Face - Blog"
   }
 ]
