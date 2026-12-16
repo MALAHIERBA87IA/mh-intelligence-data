@@ -1,19 +1,25 @@
 [
   {
+    "titulo": "How Deutsche Telekom turns conversation into connection",
+    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "fecha": "Wed, 16 Dec 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
     "titulo": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
     "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
     "fecha": "Tue, 15 Dec 2026 18:00:53 +0000",
     "fuente": "Hugging Face - Blog"
   },
   {
-    "titulo": "The judgement bubble",
-    "link": "https://openai.com/index/the-judgement-bubble",
+    "titulo": "Dynamic Weird Machine Programming",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
     "fecha": "Tue, 15 Dec 2026 18:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Dynamic Weird Machine Programming",
-    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "titulo": "The judgement bubble",
+    "link": "https://openai.com/index/the-judgement-bubble",
     "fecha": "Tue, 15 Dec 2026 18:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -108,8 +114,8 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "titulo": "How teams across MIXI build software with Codex",
+    "link": "https://openai.com/business/customer-stories/mixi-codex",
     "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -120,8 +126,8 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "How teams across MIXI build software with Codex",
-    "link": "https://openai.com/business/customer-stories/mixi-codex",
+    "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -472,11 +478,5 @@
     "link": "https://huggingface.co/blog/voice-code-bench",
     "fecha": "Wed, 02 Dec 2026 00:00:00 +0000",
     "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "OpenAI and AWS expand partnership at re:Invent",
-    "link": "https://openai.com/index/openai-aws-reinvent-2026",
-    "fecha": "Tue, 01 Dec 2026 16:30:00 +0000",
-    "fuente": "OpenAI News"
   }
 ]
