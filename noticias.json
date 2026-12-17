@@ -1,5 +1,29 @@
 [
   {
+    "titulo": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "fecha": "Thu, 17 Dec 2026 19:24:18 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "fecha": "Thu, 17 Dec 2026 17:52:43 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "Global post-election report",
+    "link": "https://openai.com/index/global-post-election-report",
+    "fecha": "Thu, 17 Dec 2026 17:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Introducing EmbeddingGemma for Biomedicine",
+    "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "fecha": "Thu, 17 Dec 2026 17:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
     "titulo": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
     "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
     "fecha": "Thu, 17 Dec 2026 17:00:00 +0000",
@@ -28,12 +52,6 @@
     "link": "https://huggingface.co/blog/smolswarm",
     "fecha": "Thu, 17 Dec 2026 00:00:00 +0000",
     "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Introducing EmbeddingGemma for Biomedicine",
-    "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "fecha": "Wed, 16 Dec 2026 17:00:00 +0000",
-    "fuente": "Google AI"
   },
   {
     "titulo": "Advancing frontier cyber defense with Gemini Titanium",
@@ -174,14 +192,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "At CodeRabbit, a designer turns ideas into software with Codex",
-    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "titulo": "How teams across MIXI build software with Codex",
+    "link": "https://openai.com/business/customer-stories/mixi-codex",
     "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "How teams across MIXI build software with Codex",
-    "link": "https://openai.com/business/customer-stories/mixi-codex",
+    "titulo": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
     "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -460,23 +478,5 @@
     "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
     "fecha": "Thu, 03 Dec 2026 14:00:00 +0000",
     "fuente": "Google AI"
-  },
-  {
-    "titulo": "How we measure alignment",
-    "link": "https://openai.com/index/how-we-measure-alignment",
-    "fecha": "Thu, 03 Dec 2026 12:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Pillsbury is rethinking access to its collective legal knowledge",
-    "link": "https://openai.com/business/customer-stories/pillsbury",
-    "fecha": "Thu, 03 Dec 2026 08:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-    "fecha": "Thu, 03 Dec 2026 05:01:31 +0000",
-    "fuente": "Hugging Face - Blog"
   }
 ]
