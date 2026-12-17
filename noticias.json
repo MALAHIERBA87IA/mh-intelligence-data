@@ -1,5 +1,41 @@
 [
   {
+    "titulo": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "fecha": "Thu, 17 Dec 2026 17:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
+    "titulo": "What artists taught us about creative tools in 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "fecha": "Thu, 17 Dec 2026 14:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
+    "titulo": "PerfectTed is making AI everyone’s advantage",
+    "link": "https://openai.com/business/customer-stories/perfectted",
+    "fecha": "Thu, 17 Dec 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "fecha": "Thu, 17 Dec 2026 00:00:00 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "SmolSwarm: learning to collaborate through self-distillation",
+    "link": "https://huggingface.co/blog/smolswarm",
+    "fecha": "Thu, 17 Dec 2026 00:00:00 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "Introducing EmbeddingGemma for Biomedicine",
+    "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "fecha": "Wed, 16 Dec 2026 17:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
     "titulo": "Advancing frontier cyber defense with Gemini Titanium",
     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "fecha": "Wed, 16 Dec 2026 16:00:00 +0000",
@@ -36,14 +72,14 @@
     "fuente": "Hugging Face - Blog"
   },
   {
-    "titulo": "Dynamic Weird Machine Programming",
-    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "titulo": "The judgement bubble",
+    "link": "https://openai.com/index/the-judgement-bubble",
     "fecha": "Tue, 15 Dec 2026 18:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "The judgement bubble",
-    "link": "https://openai.com/index/the-judgement-bubble",
+    "titulo": "Dynamic Weird Machine Programming",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
     "fecha": "Tue, 15 Dec 2026 18:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -138,8 +174,8 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "titulo": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
     "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -150,8 +186,8 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "At CodeRabbit, a designer turns ideas into software with Codex",
-    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -442,41 +478,5 @@
     "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
     "fecha": "Thu, 03 Dec 2026 05:01:31 +0000",
     "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "The demand for frontier intelligence",
-    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "fecha": "Wed, 02 Dec 2026 20:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-    "link": "https://openai.com/business/customer-stories/leave-a-nest",
-    "fecha": "Wed, 02 Dec 2026 20:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-    "link": "https://huggingface.co/blog/allenai/molmoweb2",
-    "fecha": "Wed, 02 Dec 2026 15:59:23 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-    "fecha": "Wed, 02 Dec 2026 15:06:47 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Joint statement on transition to post-quantum cryptography",
-    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-    "fecha": "Wed, 02 Dec 2026 08:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-    "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-    "fecha": "Wed, 02 Dec 2026 01:05:00 +0000",
-    "fuente": "OpenAI News"
   }
 ]
