@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "fecha": "Fri, 18 Dec 2026 05:00:13 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
     "titulo": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
     "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
     "fecha": "Thu, 17 Dec 2026 19:24:18 +0000",
@@ -472,11 +478,5 @@
     "link": "https://openai.com/business/customer-stories/intuit",
     "fecha": "Thu, 03 Dec 2026 14:00:00 +0000",
     "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "3 Gemini holiday trends — and prompts to try",
-    "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-    "fecha": "Thu, 03 Dec 2026 14:00:00 +0000",
-    "fuente": "Google AI"
   }
 ]
