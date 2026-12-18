@@ -1,8 +1,20 @@
 [
   {
+    "titulo": "Introducing GPT-Live-1.2 with full-duplex video",
+    "link": "https://openai.com/index/introducing-gpt-live-1-2",
+    "fecha": "Fri, 18 Dec 2026 08:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
     "titulo": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
     "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
     "fecha": "Fri, 18 Dec 2026 05:00:13 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "fecha": "Fri, 18 Dec 2026 00:00:00 +0000",
     "fuente": "Hugging Face - Blog"
   },
   {
@@ -96,14 +108,14 @@
     "fuente": "Hugging Face - Blog"
   },
   {
-    "titulo": "The judgement bubble",
-    "link": "https://openai.com/index/the-judgement-bubble",
+    "titulo": "Dynamic Weird Machine Programming",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
     "fecha": "Tue, 15 Dec 2026 18:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Dynamic Weird Machine Programming",
-    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "titulo": "The judgement bubble",
+    "link": "https://openai.com/index/the-judgement-bubble",
     "fecha": "Tue, 15 Dec 2026 18:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -466,17 +478,5 @@
     "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
     "fecha": "Thu, 03 Dec 2026 17:00:00 +0000",
     "fuente": "Google AI"
-  },
-  {
-    "titulo": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-    "link": "https://huggingface.co/blog/allenai/molmo3",
-    "fecha": "Thu, 03 Dec 2026 15:55:32 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-    "link": "https://openai.com/business/customer-stories/intuit",
-    "fecha": "Thu, 03 Dec 2026 14:00:00 +0000",
-    "fuente": "OpenAI News"
   }
 ]
