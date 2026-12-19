@@ -30,8 +30,26 @@
     "fuente": "Hugging Face - Blog"
   },
   {
+    "titulo": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "fecha": "Fri, 18 Dec 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "link": "https://openai.com/business/customer-stories/qodo",
+    "fecha": "Fri, 18 Dec 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
     "titulo": "Market beyond your means",
     "link": "https://openai.com/index/market-beyond-your-means",
+    "fecha": "Fri, 18 Dec 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "From better models to faster inference with Etched",
+    "link": "https://openai.com/index/faster-inference-with-etched",
     "fecha": "Fri, 18 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -240,14 +258,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "At CodeRabbit, a designer turns ideas into software with Codex",
-    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "titulo": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
     "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -459,24 +477,6 @@
     "titulo": "Harness Adapters for All, Now!",
     "link": "https://huggingface.co/blog/harness-adapters-for-all",
     "fecha": "Mon, 07 Dec 2026 00:00:00 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-    "fecha": "Sat, 05 Dec 2026 09:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Expanding AI access for California’s public servants",
-    "link": "https://openai.com/index/expanding-ai-access-california-government",
-    "fecha": "Fri, 04 Dec 2026 16:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Ash: a leading Physical AI model built for the edge",
-    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-    "fecha": "Fri, 04 Dec 2026 15:30:06 +0000",
     "fuente": "Hugging Face - Blog"
   }
 ]
