@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "fecha": "Mon, 21 Dec 2026 18:12:39 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "fecha": "Mon, 21 Dec 2026 17:08:49 +0000",
+    "fuente": "Hugging Face - Blog"
+  },
+  {
+    "titulo": "Introducing OpenAI Voyager",
+    "link": "https://openai.com/index/voyager",
+    "fecha": "Mon, 21 Dec 2026 14:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "GPT-Ada helps physicists make progress on decades-old problems",
+    "link": "https://openai.com/index/gpt-ada-physics",
+    "fecha": "Mon, 21 Dec 2026 06:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "The next generation of game development",
+    "link": "https://openai.com/index/next-generation-game-development",
+    "fecha": "Mon, 21 Dec 2026 05:44:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
     "titulo": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
     "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
     "fecha": "Fri, 18 Dec 2026 16:00:00 +0000",
@@ -30,6 +60,12 @@
     "fuente": "Hugging Face - Blog"
   },
   {
+    "titulo": "Market beyond your means",
+    "link": "https://openai.com/index/market-beyond-your-means",
+    "fecha": "Fri, 18 Dec 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
     "titulo": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
     "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
     "fecha": "Fri, 18 Dec 2026 00:00:00 +0000",
@@ -38,12 +74,6 @@
   {
     "titulo": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
     "link": "https://openai.com/business/customer-stories/qodo",
-    "fecha": "Fri, 18 Dec 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Market beyond your means",
-    "link": "https://openai.com/index/market-beyond-your-means",
     "fecha": "Fri, 18 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -258,14 +288,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "titulo": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
     "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "At CodeRabbit, a designer turns ideas into software with Codex",
-    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -448,35 +478,5 @@
     "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
     "fecha": "Tue, 08 Dec 2026 17:00:00 +0000",
     "fuente": "Google AI"
-  },
-  {
-    "titulo": "Perplexity builds and secures AI search with Codex and Daybreak",
-    "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-    "fecha": "Tue, 08 Dec 2026 08:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Millennium expands access to OpenAI models and expertise",
-    "link": "https://openai.com/index/millennium-expands-openai-access",
-    "fecha": "Tue, 08 Dec 2026 05:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Post-quantum SSH on the Hub",
-    "link": "https://huggingface.co/blog/ssh-post-quantum",
-    "fecha": "Tue, 08 Dec 2026 00:00:00 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Join Google and Kaggle’s new AI Evaluation Intensive",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-    "fecha": "Mon, 07 Dec 2026 18:00:00 +0000",
-    "fuente": "Google AI"
-  },
-  {
-    "titulo": "Harness Adapters for All, Now!",
-    "link": "https://huggingface.co/blog/harness-adapters-for-all",
-    "fecha": "Mon, 07 Dec 2026 00:00:00 +0000",
-    "fuente": "Hugging Face - Blog"
   }
 ]
