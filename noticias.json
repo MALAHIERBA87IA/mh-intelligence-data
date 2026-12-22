@@ -12,6 +12,12 @@
     "fuente": "Hugging Face - Blog"
   },
   {
+    "titulo": "70 of our most helpful tips and prompts of 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "fecha": "Mon, 21 Dec 2026 16:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
     "titulo": "Introducing OpenAI Voyager",
     "link": "https://openai.com/index/voyager",
     "fecha": "Mon, 21 Dec 2026 14:00:00 +0000",
@@ -27,6 +33,18 @@
     "titulo": "The next generation of game development",
     "link": "https://openai.com/index/next-generation-game-development",
     "fecha": "Mon, 21 Dec 2026 05:44:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "fecha": "Mon, 21 Dec 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "fecha": "Mon, 21 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
@@ -60,14 +78,8 @@
     "fuente": "Hugging Face - Blog"
   },
   {
-    "titulo": "Market beyond your means",
-    "link": "https://openai.com/index/market-beyond-your-means",
-    "fecha": "Fri, 18 Dec 2026 00:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "titulo": "From better models to faster inference with Etched",
+    "link": "https://openai.com/index/faster-inference-with-etched",
     "fecha": "Fri, 18 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -78,8 +90,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "From better models to faster inference with Etched",
-    "link": "https://openai.com/index/faster-inference-with-etched",
+    "titulo": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "fecha": "Fri, 18 Dec 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "Market beyond your means",
+    "link": "https://openai.com/index/market-beyond-your-means",
     "fecha": "Fri, 18 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -180,14 +198,14 @@
     "fuente": "Hugging Face - Blog"
   },
   {
-    "titulo": "Dynamic Weird Machine Programming",
-    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "titulo": "The judgement bubble",
+    "link": "https://openai.com/index/the-judgement-bubble",
     "fecha": "Tue, 15 Dec 2026 18:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "The judgement bubble",
-    "link": "https://openai.com/index/the-judgement-bubble",
+    "titulo": "Dynamic Weird Machine Programming",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
     "fecha": "Tue, 15 Dec 2026 18:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -390,6 +408,12 @@
     "fuente": "OpenAI News"
   },
   {
+    "titulo": "Firmware Vulnerability Research With Codex",
+    "link": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+    "fecha": "Thu, 10 Dec 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
     "titulo": "Phonon TTS now speaks 15 languages",
     "link": "https://huggingface.co/blog/phonon-15-languages",
     "fecha": "Thu, 10 Dec 2026 00:00:00 +0000",
@@ -454,29 +478,5 @@
     "link": "https://huggingface.co/blog/recall-eval",
     "fecha": "Wed, 09 Dec 2026 00:00:00 +0000",
     "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "SPECTER3: Embeddings for scientific search and patent retrieval",
-    "link": "https://huggingface.co/blog/allenai/specter3",
-    "fecha": "Tue, 08 Dec 2026 20:06:21 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Scaling a coordinated response to critical vulnerabilities",
-    "link": "https://openai.com/index/vulnerability-response-with-ai",
-    "fecha": "Tue, 08 Dec 2026 18:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-    "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-    "fecha": "Tue, 08 Dec 2026 17:00:00 +0000",
-    "fuente": "Google AI"
-  },
-  {
-    "titulo": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-    "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-    "fecha": "Tue, 08 Dec 2026 17:00:00 +0000",
-    "fuente": "Google AI"
   }
 ]
