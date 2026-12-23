@@ -1,5 +1,17 @@
 [
   {
+    "titulo": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "fecha": "Tue, 22 Dec 2026 19:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
+    "titulo": "An update on OpenAI’s approach to safety cases",
+    "link": "https://openai.com/index/openai-safety-cases-update",
+    "fecha": "Tue, 22 Dec 2026 12:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
     "titulo": "Opening an OpenAI Office in Canada",
     "link": "https://openai.com/index/opening-an-openai-office-in-canada",
     "fecha": "Tue, 22 Dec 2026 00:00:00 +0000",
@@ -84,8 +96,8 @@
     "fuente": "Hugging Face - Blog"
   },
   {
-    "titulo": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "titulo": "From better models to faster inference with Etched",
+    "link": "https://openai.com/index/faster-inference-with-etched",
     "fecha": "Fri, 18 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -96,8 +108,8 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "From better models to faster inference with Etched",
-    "link": "https://openai.com/index/faster-inference-with-etched",
+    "titulo": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
     "fecha": "Fri, 18 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -204,14 +216,14 @@
     "fuente": "Hugging Face - Blog"
   },
   {
-    "titulo": "The judgement bubble",
-    "link": "https://openai.com/index/the-judgement-bubble",
+    "titulo": "Dynamic Weird Machine Programming",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
     "fecha": "Tue, 15 Dec 2026 18:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Dynamic Weird Machine Programming",
-    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "titulo": "The judgement bubble",
+    "link": "https://openai.com/index/the-judgement-bubble",
     "fecha": "Tue, 15 Dec 2026 18:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -466,17 +478,5 @@
     "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
     "fecha": "Wed, 09 Dec 2026 17:00:00 +0000",
     "fuente": "Google AI"
-  },
-  {
-    "titulo": "How Mazda and OpenAI are rethinking automotive design with Astra",
-    "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "fecha": "Wed, 09 Dec 2026 16:00:00 +0000",
-    "fuente": "OpenAI News"
-  },
-  {
-    "titulo": "How much water and electricity does AI use?",
-    "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-    "fecha": "Wed, 09 Dec 2026 09:00:00 +0000",
-    "fuente": "OpenAI News"
   }
 ]
