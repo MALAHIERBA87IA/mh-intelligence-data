@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "Animating worlds",
+    "link": "https://openai.com/index/animating-worlds",
+    "fecha": "Wed, 23 Dec 2026 00:00:00 +0000",
+    "fuente": "OpenAI News"
+  },
+  {
     "titulo": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
     "link": "https://openai.com/index/chatgpt-financial-services-updates",
     "fecha": "Tue, 22 Dec 2026 19:00:00 +0000",
@@ -54,14 +60,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "titulo": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
     "fecha": "Mon, 21 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "titulo": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
     "fecha": "Mon, 21 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -216,14 +222,14 @@
     "fuente": "Hugging Face - Blog"
   },
   {
-    "titulo": "Dynamic Weird Machine Programming",
-    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "titulo": "The judgement bubble",
+    "link": "https://openai.com/index/the-judgement-bubble",
     "fecha": "Tue, 15 Dec 2026 18:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "The judgement bubble",
-    "link": "https://openai.com/index/the-judgement-bubble",
+    "titulo": "Dynamic Weird Machine Programming",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
     "fecha": "Tue, 15 Dec 2026 18:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -318,14 +324,14 @@
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "At CodeRabbit, a designer turns ideas into software with Codex",
-    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
   {
-    "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
-    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "titulo": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
     "fecha": "Mon, 14 Dec 2026 00:00:00 +0000",
     "fuente": "OpenAI News"
   },
@@ -472,11 +478,5 @@
     "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
     "fecha": "Wed, 09 Dec 2026 17:04:49 +0000",
     "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "We’re co-designing an AI research assistant for policymakers.",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-    "fecha": "Wed, 09 Dec 2026 17:00:00 +0000",
-    "fuente": "Google AI"
   }
 ]
