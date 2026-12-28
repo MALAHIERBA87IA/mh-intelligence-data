@@ -1,5 +1,11 @@
 [
   {
+    "titulo": "6 ways to stick to your 2027 resolutions with Search",
+    "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "fecha": "Mon, 28 Dec 2026 16:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
     "titulo": "Animating worlds",
     "link": "https://openai.com/index/animating-worlds",
     "fecha": "Wed, 23 Dec 2026 00:00:00 +0000",
@@ -472,11 +478,5 @@
     "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
     "fecha": "Wed, 09 Dec 2026 19:14:53 +0000",
     "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-    "fecha": "Wed, 09 Dec 2026 18:00:00 +0000",
-    "fuente": "OpenAI News"
   }
 ]
