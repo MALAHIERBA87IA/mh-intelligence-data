@@ -1,5 +1,17 @@
 [
   {
+    "titulo": "60 of our biggest announcements in 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "fecha": "Tue, 29 Dec 2026 15:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
+    "titulo": "The latest AI news we announced in December 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "fecha": "Tue, 29 Dec 2026 15:00:00 +0000",
+    "fuente": "Google AI"
+  },
+  {
     "titulo": "6 ways to stick to your 2027 resolutions with Search",
     "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
     "fecha": "Mon, 28 Dec 2026 16:00:00 +0000",
@@ -465,18 +477,6 @@
     "titulo": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
     "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
     "fecha": "Thu, 10 Dec 2026 00:00:00 +0000",
-    "fuente": "Hugging Face - Blog"
-  },
-  {
-    "titulo": "Try your Google AI Ultra plan in eligible coding agents",
-    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "fecha": "Wed, 09 Dec 2026 22:30:00 +0000",
-    "fuente": "Google AI"
-  },
-  {
-    "titulo": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-    "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-    "fecha": "Wed, 09 Dec 2026 19:14:53 +0000",
     "fuente": "Hugging Face - Blog"
   }
 ]
